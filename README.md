@@ -1,7 +1,7 @@
 # Explaining and Deferring: Interpretable vs. Black-Box Models with SHAP and Human Oversight on Breast Cancer Diagnosis
 
 **Author:** Daniel Fetz (Student ID: 2026192682)  
-**Course:** Human-Centered AI (HCAI) — Master's Course Lab Project
+**Course:** Human-Centered AI (HCAI) — Prof. Luis Macedo
 
 ---
 
